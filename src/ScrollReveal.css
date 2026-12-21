@@ -1,0 +1,36 @@
+@media (prefers-reduced-motion: no-preference) {
+  .site-main [data-scroll-reveal="pending"] {
+    opacity: 0;
+  }
+
+  .site-main [data-scroll-reveal="visible"] {
+    animation: monarch-section-rise 1.4s cubic-bezier(.22, .61, .36, 1) both;
+  }
+}
+
+@keyframes monarch-section-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 55px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-main [data-scroll-reveal] {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
+
+@media print {
+  .site-main [data-scroll-reveal] {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

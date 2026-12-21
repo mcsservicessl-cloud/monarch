@@ -1,0 +1,275 @@
+.dynasty-restaurant-page {
+  --restaurant-orange: #e65b2d;
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  font-family: 'Lora', Georgia, serif;
+}
+
+.dynasty-restaurant-page p {
+  text-align: left;
+  font-family: 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.dynasty-restaurant-banner {
+  width: 100%;
+  height: clamp(170px, 24vw, 330px);
+  overflow: hidden;
+}
+
+.dynasty-restaurant-banner-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-position: center;
+  object-fit: cover;
+}
+
+.dynasty-restaurant-intro {
+  display: grid;
+  min-height: 355px;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+  padding: 55px 7%;
+  background: #000;
+}
+
+.dynasty-restaurant-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--restaurant-orange);
+}
+
+.dynasty-restaurant-logo img {
+  display: block;
+  width: min(100%, 420px);
+  height: auto;
+  object-fit: contain;
+}
+
+.dynasty-restaurant-intro-content {
+  max-width: 560px;
+}
+
+.dynasty-restaurant-intro-content h1 {
+  margin: 0 0 18px;
+  color: var(--restaurant-orange);
+  font: 500 46px/.95 'Wondershine', Georgia, serif;
+  text-align: left;
+}
+
+.dynasty-restaurant-intro-content p {
+  margin: 0 0 13px;
+  color: #fff;
+  line-height: 1.55;
+}
+
+.dynasty-restaurant-why {
+  display: grid;
+  min-height: 560px;
+  grid-template-columns: 1fr 1fr;
+  background: #fff;
+  color: #222;
+}
+
+.dynasty-restaurant-why-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 55px 10%;
+  text-align: left;
+}
+
+.dynasty-restaurant-why-content h2 {
+  margin: 0 0 16px;
+  color: var(--restaurant-orange);
+  font: 500 42px/1 'Cormorant Garamond', Georgia, serif;
+  text-align: left;
+}
+
+.dynasty-restaurant-why-content ul {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.dynasty-restaurant-why-content li {
+  font-family: 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.dynasty-restaurant-why-content li::before {
+  color: #000;
+  content: "• ";
+}
+
+.dynasty-restaurant-why-content h3 {
+  margin: 0 0 18px;
+  color: var(--restaurant-orange);
+  font: 500 22px/1.08 'Cormorant Garamond', Georgia, serif;
+}
+
+.dynasty-restaurant-phone {
+  margin-left: 0;
+  color: #111;
+  font: 400 22px 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+  text-decoration: none;
+}
+
+.dynasty-restaurant-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dynasty-restaurant-why-image {
+  position: relative;
+  height: 560px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.dynasty-restaurant-why-slide,
+.dynasty-restaurant-private-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity .6s ease;
+}
+
+.dynasty-restaurant-why-slide.is-active,
+.dynasty-restaurant-private-slide.is-active {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dynasty-restaurant-why-slide,
+  .dynasty-restaurant-private-slide {
+    transition: none;
+  }
+}
+
+.dynasty-restaurant-private {
+  display: grid;
+  min-height: 600px;
+  grid-template-columns: 1fr 1fr;
+  background: #000;
+}
+
+.dynasty-restaurant-private-image {
+  height: 600px;
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.dynasty-restaurant-private-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 55px 10%;
+}
+
+.dynasty-restaurant-private-content h2 {
+  margin: 0 0 18px;
+  color: var(--restaurant-orange);
+  font: 500 40px/.95 'Cormorant Garamond', Georgia, serif;
+  text-align: left;
+}
+
+.dynasty-restaurant-private-content p {
+  max-width: 480px;
+  margin: 0 0 25px;
+  color: #fff;
+  line-height: 1.65;
+}
+
+.dynasty-restaurant-reservation {
+  text-align: left;
+  color: var(--restaurant-orange);
+  font: 400 22px/1.3 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .dynasty-restaurant-intro {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 45px 30px;
+  }
+
+  .dynasty-restaurant-logo img {
+    width: min(100%, 320px);
+  }
+
+  .dynasty-restaurant-intro-content {
+    max-width: 100%;
+  }
+
+  .dynasty-restaurant-why,
+  .dynasty-restaurant-private {
+    grid-template-columns: 1fr;
+  }
+
+  .dynasty-restaurant-why-content,
+  .dynasty-restaurant-private-content {
+    padding: 45px 30px;
+  }
+
+  .dynasty-restaurant-private-image {
+    height: 420px;
+  }
+
+  .dynasty-restaurant-why-image {
+    height: 420px;
+  }
+}
+
+@media (max-width: 760px) {
+  .dynasty-restaurant-banner {
+    height: clamp(180px, 42vw, 300px);
+  }
+}
+
+@media (max-width: 480px) {
+  .dynasty-restaurant-intro {
+    padding: 40px 22px;
+  }
+
+  .dynasty-restaurant-intro-content h1 {
+    font-size: 30px;
+  }
+
+  .dynasty-restaurant-why-content,
+  .dynasty-restaurant-private-content {
+    padding: 40px 22px;
+  }
+
+  .dynasty-restaurant-why-content h2 {
+    font-size: 36px;
+  }
+
+  .dynasty-restaurant-private-image {
+    height: 360px;
+  }
+
+  .dynasty-restaurant-why-image {
+    height: 360px;
+  }
+
+  .dynasty-restaurant-private-content h2 {
+    font-size: 34px;
+  }
+
+  .dynasty-restaurant-reservation {
+    font-size: 19px;
+  }
+}

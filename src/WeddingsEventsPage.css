@@ -1,0 +1,304 @@
+.weddings-page {
+  --weddings-gold: #c9b77b;
+  --weddings-gold-dark: #ad9958;
+  --weddings-ink: #3d3932;
+  --weddings-muted: #77736c;
+  color: var(--weddings-ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 17px;
+}
+
+.weddings-page p {
+  text-align: left;
+}
+
+.weddings-page-header {
+  width: 100%;
+  height: clamp(170px, 24vw, 330px);
+  overflow: hidden;
+  background: #ddd;
+}
+
+.weddings-page-banner-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 52%;
+}
+
+.weddings-ornament-band {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+}
+
+.weddings-ornament-band img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.weddings-page-intro {
+  width: min(var(--page-max-width), calc(100% - 2 * var(--page-gutter)));
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: 50px 0 72px;
+}
+
+.weddings-page-intro h1,
+.weddings-venue-copy h2 {
+  margin: 0 0 20px;
+  color: var(--weddings-gold);
+  font: 400 clamp(29px, 3.3vw, 39px)/.95 'Cormorant Garamond', Georgia, serif;
+  text-align: left;
+}
+
+.weddings-page-intro h1 {
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: 'Wondershine', Georgia, serif;
+  font-size: 46px;
+  text-align: center;
+}
+
+.weddings-page-intro p {
+  text-align: center;
+}
+
+.weddings-page-intro p,
+.weddings-venue-copy p {
+  margin: 0 0 13px;
+  color: var(--weddings-muted);
+  font: 400 17px/1.42 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+}
+
+.weddings-venue-list {
+  display: flex;
+  width: 100%;
+  max-width: none;
+  flex-direction: column;
+  gap: 90px;
+  margin: 0 auto;
+  padding: 10px 0 32px;
+}
+
+.weddings-venue-row {
+  display: grid;
+  min-height: 340px;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 4%;
+}
+
+.weddings-venue-row.is-reverse .weddings-venue-image {
+  order: 2;
+}
+
+@media (min-width: 1001px) {
+  .weddings-venue-row.has-slider {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 3%;
+  }
+
+  .weddings-venue-row.has-slider.is-reverse {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  }
+}
+
+.weddings-venue-row.is-reverse .weddings-venue-copy {
+  order: 1;
+}
+
+.weddings-venue-image {
+  position: relative;
+  min-width: 0;
+}
+
+.weddings-venue-slider {
+  position: relative;
+  z-index: 1;
+  height: clamp(340px, 42vw, 500px);
+  overflow: hidden;
+  background: #fff;
+}
+
+.weddings-venue-slider .weddings-venue-photo {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  transition: opacity .6s ease;
+}
+
+.weddings-venue-slider .weddings-venue-photo.is-active {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .weddings-venue-slider .weddings-venue-photo { transition: none; }
+}
+
+.weddings-venue-photo {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: clamp(270px, 34vw, 390px);
+  object-fit: cover;
+}
+
+.weddings-venue-copy {
+  min-width: 0;
+  padding: 12px var(--page-gutter) 12px 0;
+}
+
+.weddings-venue-row.is-reverse .weddings-venue-copy {
+  padding: 12px 0 12px var(--page-gutter);
+}
+
+.weddings-venue-copy h2 {
+  margin-bottom: 16px;
+}
+
+.weddings-venue-copy p {
+  margin-bottom: 12px;
+}
+
+.weddings-features {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 18px;
+}
+
+.weddings-feature {
+  display: flex;
+  min-height: 112px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 8px;
+  border: 1px solid #d9d0ae;
+  border-radius: 15px 0;
+  color: var(--weddings-gold-dark);
+  text-align: center;
+}
+
+.weddings-feature-icon {
+  display: block;
+  width: 28px;
+  height: 30px;
+  margin-bottom: 6px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.weddings-feature strong {
+  margin-bottom: 5px;
+  font: 500 17px 'Cormorant Garamond', Georgia, serif;
+}
+
+.weddings-feature span:last-child {
+  color: #9b916f;
+  font: 400 11px/1.25 'Cormorant Garamond', Georgia, serif;
+}
+
+.weddings-floating-contact {
+  position: fixed;
+  z-index: 5;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.weddings-floating-contact span {
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: #fff;
+  color: #222;
+  font-size: 11px;
+  box-shadow: 0 2px 14px #0002;
+}
+
+.weddings-floating-contact b {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--weddings-gold);
+  color: #111;
+  font-size: 20px;
+  box-shadow: 0 2px 12px #0002;
+}
+
+@media (max-width: 760px) {
+  .weddings-page-header {
+    height: clamp(180px, 42vw, 300px);
+  }
+
+  .weddings-page-intro {
+    width: calc(100% - 32px);
+    padding: 42px 0 48px;
+  }
+
+  .weddings-venue-list {
+    width: 100%;
+    gap: 65px;
+    padding: 5px 0 24px;
+  }
+
+  .weddings-venue-row {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .weddings-venue-row.is-reverse .weddings-venue-image,
+  .weddings-venue-row.is-reverse .weddings-venue-copy {
+    order: initial;
+  }
+
+  .weddings-venue-photo {
+    height: clamp(230px, 62vw, 370px);
+  }
+
+  .weddings-venue-slider {
+    height: clamp(280px, 78vw, 440px);
+  }
+
+  .weddings-venue-row .weddings-venue-copy {
+    padding: 0 20px;
+  }
+
+}
+
+@media (max-width: 430px) {
+  .weddings-features {
+    gap: 5px;
+  }
+
+  .weddings-feature {
+    min-height: 108px;
+    padding: 9px 5px;
+  }
+
+  .weddings-feature strong {
+    font-size: 15px;
+  }
+
+  .weddings-feature span:last-child {
+    font-size: 10px;
+  }
+
+  .weddings-floating-contact {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .weddings-floating-contact span {
+    display: none;
+  }
+}

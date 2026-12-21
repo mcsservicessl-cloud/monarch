@@ -1,0 +1,611 @@
+.additional-home-sections {
+  --dynasty-black: #050505;
+  --dynasty-gold: #c8b77d;
+  --dynasty-orange: #e65b2d;
+  --dynasty-muted: #77736c;
+  color: #24211d;
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 17px;
+}
+
+.additional-home-sections a,
+.dynasty-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.dynasty-dining {
+  position: relative;
+  overflow: hidden;
+  padding: 72px var(--page-gutter);
+  background: var(--dynasty-black);
+  color: #fff;
+}
+
+.dynasty-dining-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 7%;
+  max-width: var(--page-max-width);
+  min-height: 330px;
+  margin: 0 auto;
+}
+
+.dynasty-dining-copy {
+  max-width: 470px;
+  text-align: left;
+}
+
+.dynasty-brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0 0 18px;
+  color: var(--dynasty-orange) !important;
+}
+
+.dynasty-brand-script {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(48px, 6vw, 76px);
+  font-style: italic;
+  font-weight: 600;
+  line-height: .78;
+  letter-spacing: -4px;
+}
+
+.dynasty-brand-sub {
+  margin-top: 9px;
+  color: #d9b49c;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.dynasty-dining-copy h2 {
+  margin: 0 0 12px;
+  color: #fff;
+  font: 500 clamp(25px, 3vw, 34px)/1.05 'Cormorant Garamond', Georgia, serif;
+  text-align: left;
+}
+
+.dynasty-dining-copy > p {
+  max-width: 470px;
+  margin: 0 0 23px;
+  color: #eee;
+  font: 400 17px/1.55 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+}
+
+.dynasty-button {
+  display: inline-block;
+  padding: 11px 20px;
+  border-radius: 2px;
+  font-size: 12px;
+  transition: transform .2s, background .2s;
+}
+
+.dynasty-button:hover {
+  transform: translateY(-2px);
+}
+
+.dynasty-button-orange {
+  background: var(--dynasty-orange);
+  color: #fff !important;
+}
+
+.dynasty-dining-visual {
+  justify-self: end;
+  width: 100%;
+  max-width: 700px;
+}
+
+.dynasty-dining-slides {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+  background: #171717;
+}
+
+.dynasty-dining-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity .6s ease;
+}
+
+.dynasty-dining-slide.is-active {
+  opacity: 1;
+}
+
+.dynasty-dining-dots {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+  padding-top: 12px;
+}
+
+.dynasty-dining-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #777;
+  cursor: pointer;
+}
+
+.dynasty-dining-dot.is-active {
+  background: #fff;
+}
+
+.dynasty-section-pad {
+  padding: 92px var(--page-gutter);
+}
+
+.dynasty-catering-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4%;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+}
+
+.dynasty-catering-slides {
+  position: relative;
+  width: 100%;
+  height: 540px;
+  overflow: hidden;
+  background: #171717;
+}
+
+.dynasty-catering-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity .6s ease;
+}
+
+.dynasty-catering-slide.is-active {
+  opacity: 1;
+}
+
+.dynasty-catering-copy {
+  padding: 5px 0;
+  text-align: left;
+}
+
+.dynasty-eyebrow {
+  margin: 0 0 10px;
+  color: #a99456;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.dynasty-catering-copy h2,
+.dynasty-gallery-heading h2 {
+  margin: 0 0 23px;
+  color: var(--dynasty-gold);
+  font: 400 clamp(31px, 3.5vw, 43px)/.98 'Cormorant Garamond', Georgia, serif;
+  text-align: left;
+}
+
+.dynasty-catering-copy > p:not(.dynasty-eyebrow) {
+  color: var(--dynasty-muted);
+  font: 400 17px/1.55 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+}
+
+.dynasty-catering-copy .dynasty-contact-details {
+  margin-top: 24px;
+}
+
+.dynasty-contact-details strong {
+  color: #5b5751;
+  font-weight: 600;
+}
+
+.dynasty-gallery-section {
+  padding-top: 10px;
+  padding-bottom: 0;
+}
+
+.dynasty-gallery-heading {
+  max-width: var(--page-max-width);
+  width: calc(100% - 2 * var(--page-gutter));
+  margin: 0 auto;
+  padding: 0 0 20px;
+}
+
+.dynasty-gallery-heading h2 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.dynasty-gallery-heading h2 span {
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 22px;
+  vertical-align: middle;
+}
+
+.dynasty-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-auto-rows: clamp(130px, 16vw, 245px);
+  gap: 0;
+}
+
+.dynasty-gallery-item {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: #ddd;
+  cursor: zoom-in;
+}
+
+.dynasty-gallery-item:disabled {
+  cursor: default;
+}
+
+.dynasty-gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  transition: transform .5s, filter .5s;
+}
+
+.dynasty-gallery-item:not(:disabled):hover img {
+  transform: scale(1.06);
+  filter: brightness(.85);
+}
+
+.dynasty-gallery-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 16px;
+  background: linear-gradient(135deg, #d8cfb8, #796c51);
+  color: #fff;
+  cursor: default;
+  text-align: center;
+}
+
+.dynasty-gallery-placeholder span {
+  font: 400 20px/1.1 'Cormorant Garamond', Georgia, serif;
+}
+
+.dynasty-gallery-placeholder small {
+  font-size: 9px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.dynasty-lightbox {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 6vw;
+  background: rgba(0, 0, 0, .93);
+}
+
+.dynasty-lightbox[hidden] {
+  display: none;
+}
+
+.dynasty-lightbox img {
+  width: auto;
+  max-width: min(82vw, 1050px);
+  max-height: 82vh;
+  object-fit: contain;
+}
+
+.dynasty-lightbox button {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 42px;
+  cursor: pointer;
+}
+
+.dynasty-lightbox-close {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+}
+
+.dynasty-lightbox-prev,
+.dynasty-lightbox-next {
+  padding: 10px;
+}
+
+.dynasty-floating-contact {
+  position: fixed;
+  z-index: 5;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dynasty-floating-contact span {
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: #fff;
+  color: #222;
+  font-size: 11px;
+  box-shadow: 0 2px 14px #0002;
+}
+
+.dynasty-floating-contact b {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--dynasty-gold);
+  color: #111;
+  font-size: 20px;
+  box-shadow: 0 2px 12px #0002;
+}
+
+.dynasty-footer {
+  --dynasty-gold: #c8b77d;
+  --footer-gutter: var(--page-gutter);
+  position: relative;
+  overflow: hidden;
+  padding: 0 var(--footer-gutter) 25px;
+  background: #030303;
+  color: #eee;
+  text-align: left;
+}
+
+.dynasty-footer-art {
+  overflow: hidden;
+  margin: 0 calc(0px - var(--footer-gutter)) 24px;
+}
+
+.dynasty-footer-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dynasty-footer-art--dynasty {
+  height: 110px;
+}
+
+.dynasty-footer-art--dynasty img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.dynasty-footer-content {
+  display: grid;
+  grid-template-columns: 1.25fr .7fr 1.1fr;
+  align-items: start;
+  gap: 12%;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+}
+
+.dynasty-footer-logo {
+  display: inline-flex;
+  width: max-content;
+  margin: 0 0 16px;
+}
+
+.dynasty-footer-logo-image {
+  display: block;
+  width: 120px;
+  height: 70px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.dynasty-footer-about p,
+.dynasty-footer-contact p {
+  color: #e5e0d5;
+  font: 400 12px/1.35 'Cormorant Garamond', Georgia, serif;
+}
+
+.dynasty-footer-about p {
+  max-width: 290px;
+}
+
+.dynasty-footer h3 {
+  margin: 8px 0 18px;
+  color: #fff;
+  font: 600 13px 'Cormorant Garamond', Georgia, serif;
+}
+
+.dynasty-footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.dynasty-footer-links a {
+  color: #e5e0d5;
+  font: 400 12px 'Cormorant Garamond', Georgia, serif;
+}
+
+.dynasty-footer-links a:hover,
+.dynasty-footer-contact a:hover {
+  color: var(--dynasty-gold);
+}
+
+.dynasty-footer-contact p {
+  margin: 0 0 9px;
+}
+
+.dynasty-footer-contact p span {
+  display: inline-block;
+  width: 18px;
+  color: var(--dynasty-gold);
+}
+
+.dynasty-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.dynasty-socials a {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--dynasty-gold);
+  color: #080808;
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-weight: 600;
+}
+
+.dynasty-socials svg {
+  display: block;
+  width: 15px;
+  height: 15px;
+}
+
+.dynasty-copyright {
+  margin: 28px 0 0;
+  color: #ddd;
+  font: 400 9px 'Cormorant Garamond', Georgia, serif;
+  text-align: left;
+}
+
+@media (max-width: 760px) {
+  .dynasty-dining {
+    padding: 55px 6%;
+  }
+
+  .dynasty-footer-art--dynasty {
+    height: 80px;
+  }
+
+  .dynasty-dining-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .dynasty-dining-copy {
+    max-width: 600px;
+  }
+
+  .dynasty-dining-visual {
+    justify-self: stretch;
+    max-width: none;
+  }
+
+  .dynasty-dining-slides {
+    height: clamp(320px, 90vw, 500px);
+  }
+
+  .dynasty-section-pad {
+    padding: 65px 6%;
+  }
+
+  .dynasty-catering-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .dynasty-catering-slides {
+    height: clamp(320px, 78vw, 460px);
+  }
+
+  .dynasty-catering-copy h2 {
+    max-width: 580px;
+  }
+
+  .dynasty-gallery-heading {
+    width: auto;
+    padding: 0 6% 16px;
+  }
+
+  .dynasty-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: clamp(150px, 38vw, 260px);
+  }
+
+  .dynasty-footer {
+    --footer-gutter: 6vw;
+    padding: 0 var(--footer-gutter) 22px;
+  }
+
+  .dynasty-footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 12%;
+  }
+
+  .dynasty-footer-about {
+    grid-column: 1 / -1;
+  }
+
+  .dynasty-footer-about p {
+    max-width: 460px;
+  }
+
+  .dynasty-copyright {
+    line-height: 1.5;
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 430px) {
+  .dynasty-dining-copy h2 {
+    font-size: 28px;
+  }
+
+  .dynasty-brand-script {
+    font-size: 58px;
+  }
+
+  .dynasty-footer-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .dynasty-footer-about {
+    grid-column: auto;
+  }
+
+  .dynasty-floating-contact {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .dynasty-floating-contact span {
+    display: none;
+  }
+
+  .dynasty-lightbox {
+    gap: 4px;
+    padding: 12px;
+  }
+
+  .dynasty-lightbox img {
+    max-width: 78vw;
+  }
+
+  .dynasty-lightbox button {
+    font-size: 34px;
+  }
+}
