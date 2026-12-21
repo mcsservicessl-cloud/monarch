@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { SectionImage } from "./HomeSections.jsx";
+import QuotationForm from "./QuotationForm.jsx";
 import "./WeddingsEventsPage.css";
 import weddingsHeaderImage from "./assets/wedding&eventsheader.jpg";
 import patternImage from "./assets/pattern.png";
@@ -172,7 +173,15 @@ export default function WeddingsEventsPage() {
               )}
             </div>
             <div className="weddings-venue-copy">
-              <h2>{venue.title}<br />{venue.subtitle}</h2>
+              <h2>
+                {venue.title}<br />
+                {venue.id === "tuscany" ? (
+                  <span className="weddings-tuscany-subtitle">
+                    <span>{venue.subtitle}</span>
+                    <img className="weddings-title-icon" src={brandingIcon} alt="" aria-hidden="true" />
+                  </span>
+                ) : venue.subtitle}
+              </h2>
               <p>{venue.description}</p>
               <div className="weddings-features">
                 {venue.features.map((feature) => (
@@ -187,6 +196,8 @@ export default function WeddingsEventsPage() {
           </article>
         ))}
       </section>
+
+      <QuotationForm />
 
       <a className="weddings-floating-contact" href="tel:+94112776611" aria-label="Call Grand Monarch">
         <span>Contact us</span><b aria-hidden="true">☎</b>

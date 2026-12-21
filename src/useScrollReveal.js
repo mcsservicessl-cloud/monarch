@@ -3,7 +3,7 @@ import "./ScrollReveal.css";
 
 const revealTargets = {
   home: "section:not(.monarch-hero):not(.dynasty-gallery-section), .dynasty-gallery-heading, .dynasty-gallery-grid",
-  weddings: ".weddings-page-intro, .weddings-venue-row",
+  weddings: ".weddings-page-intro, .weddings-venue-row, .weddings-quotation",
   dynasty: ".dynasty-restaurant-intro, .dynasty-restaurant-why, .dynasty-restaurant-private",
   patisserie: ".patisserie-main",
   about: ".about-row",

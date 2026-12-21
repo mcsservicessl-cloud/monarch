@@ -126,10 +126,46 @@ code {
   font-family: 'Wondershine', Georgia, serif;
 }
 
+#root .site-main :is(h1, h2) {
+  font-size: 46px;
+  line-height: 1.2;
+  overflow-wrap: break-word;
+}
+
+#root .site-main :is(h1, h2)::after {
+  content: '';
+  display: inline-block;
+  width: 32px;
+  height: 35px;
+  margin-left: 8px;
+  vertical-align: middle;
+  background: url('./assets/branding-icon-monarch.svg') center / contain no-repeat;
+}
+
+#root .site-main .dynasty-dining h2::after,
+#root .site-main .dynasty-restaurant-page :is(h1, h2)::after {
+  content: none;
+}
+
 @media (max-width: 768px) {
   #root .site-main :is(h1, h2) {
     font-size: 25px;
-    line-height: 1.2;
+  }
+
+  #root .site-main :is(.monarch-discover-btn, .monarch-ballroom-btn, .dynasty-button) {
+    display: block;
+    width: fit-content;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  #root .contact-submit {
+    justify-content: center;
+  }
+
+  #root .monarch-intro h1::after {
+    display: block;
+    margin: 16px auto 0;
   }
 
   #root :is(.site-main, .dynasty-footer) :is(h1, h2, h3, h4, h5, h6, p, li) {

@@ -13,7 +13,6 @@ import cateringHomeImage4 from "./assets/catering-home4.jpg";
 import monarchLogo from "./assets/monarchlogo.png";
 import patternImage from "./assets/pattern.png";
 import dynastyPatternImage from "./assets/dynasty-pattern.png";
-import brandingIcon from "./assets/branding-icon-monarch.svg";
 
 const siteHref = (path = "") => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
 
@@ -245,7 +244,7 @@ export default function AdditionalHomeSections({ onNavigate }) {
 
       <section className="dynasty-gallery-section" id="gallery" aria-labelledby="gallery-heading">
         <div className="dynasty-gallery-heading">
-          <h2 id="gallery-heading">Image Gallery <img className="dynasty-gallery-heading-icon" src={brandingIcon} alt="" aria-hidden="true" /></h2>
+          <h2 id="gallery-heading">Image Gallery</h2>
         </div>
         <div className="dynasty-gallery-grid">
           {galleryImages.map((image, index) => (
@@ -385,7 +384,8 @@ export function SiteFooter({ isWeddingsPage = false, isDynastyPage = false, isPa
       </div>
 
       <p className="dynasty-copyright">
-        All rights reserved Grand Monarch (Pvt) Ltd © 2025. Powered by Miracle
+        All rights reserved Grand Monarch (Pvt) Ltd © 2025. Powered by{" "}
+        <a href="https://miraclecreatives.com/" target="_blank" rel="noopener noreferrer">Miracle</a>
       </p>
     </footer>
   );

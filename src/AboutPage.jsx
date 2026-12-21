@@ -2,7 +2,6 @@ import aboutHeaderImage from "./assets/about-himg.jpg";
 import aboutStoryImage from "./assets/1secimgab.png";
 import aboutLocationImage from "./assets/2secimgab.png";
 import patternImage from "./assets/pattern.png";
-import brandingIcon from "./assets/branding-icon-monarch.svg";
 import "./AboutPage.css";
 
 export default function AboutPage() {
@@ -18,7 +17,7 @@ export default function AboutPage() {
       <div className="about-container">
         <section className="about-row" aria-labelledby="about-story-heading">
           <div className="about-text">
-            <h1 id="about-story-heading">Our Story <img className="about-heading-icon" src={brandingIcon} alt="" aria-hidden="true" /></h1>
+            <h1 id="about-story-heading">Our Story</h1>
             <p>
               Grand Monarch began with a vision to create a venue that redefines
               elegance, blending timeless luxury with modern accessibility. Born
@@ -52,7 +51,7 @@ export default function AboutPage() {
             <img className="about-photo about-composite-photo" src={aboutLocationImage} alt="The entrance to Grand Monarch in Thalawathugoda" loading="lazy" />
           </div>
           <div className="about-text">
-            <h2 id="about-location-heading">Our Location <img className="about-heading-icon" src={brandingIcon} alt="" aria-hidden="true" /></h2>
+            <h2 id="about-location-heading">Our Location</h2>
             <p>
               Situated in the heart of Thalawathugoda, in Colombo District,
               Grand Monarch enjoys close proximity to Sri Jayewardenepura Kotte,

@@ -1,0 +1,153 @@
+.weddings-quotation {
+  width: min(var(--page-max-width), calc(100% - 2 * var(--page-gutter)));
+  margin: 0 auto;
+  padding: 72px 0 80px;
+}
+
+#root .site-main .weddings-quotation h2 {
+  margin: 0 0 64px;
+  color: var(--weddings-gold);
+  text-align: center;
+}
+
+#root .site-main .weddings-quotation h2::after {
+  content: none;
+}
+
+.quotation-fields {
+  display: grid;
+  min-width: 0;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.quotation-name-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.quotation-field {
+  min-width: 0;
+}
+
+.quotation-field input,
+.quotation-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 56px;
+  padding: 15px 19px;
+  border: 1px solid #d9d9df;
+  border-radius: 9px;
+  background: #fff;
+  color: #3d3932;
+  font: 400 18px/24px 'DM Sans', Arial, sans-serif;
+}
+
+.quotation-field textarea {
+  resize: vertical;
+}
+
+.quotation-field input::placeholder,
+.quotation-field textarea::placeholder {
+  color: #85858c;
+  opacity: 1;
+}
+
+.quotation-field input:focus-visible,
+.quotation-field textarea:focus-visible,
+.quotation-submit:focus-visible {
+  outline: 2px solid #ad9958;
+  outline-offset: 3px;
+}
+
+.quotation-submit {
+  display: flex;
+  width: 100%;
+  min-height: 53px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--weddings-gold);
+  color: #fff;
+  font: 600 18px/24px 'DM Sans', Arial, sans-serif;
+  cursor: pointer;
+  transition: background-color .2s;
+}
+
+.quotation-submit:hover {
+  background: var(--weddings-gold-dark);
+}
+
+.quotation-fields:disabled {
+  opacity: .65;
+}
+
+.quotation-submit:disabled {
+  cursor: wait;
+}
+
+.quotation-label,
+.quotation-honeypot {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.quotation-message {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border: 1px solid #e5dbc3;
+  border-radius: 9px;
+  font: 400 17px/1.5 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+}
+
+.quotation-message:empty {
+  display: none;
+}
+
+.quotation-message.is-success {
+  color: #27513b;
+  border-color: #c6ddcf;
+  background: #f0f7f2;
+}
+
+.quotation-message.is-error {
+  color: #8b3430;
+  border-color: #e4c7c4;
+  background: #fbf1f0;
+}
+
+@media (max-width: 768px) {
+  .weddings-quotation {
+    width: calc(100% - 40px);
+    padding: 45px 0 55px;
+  }
+
+  #root .site-main .weddings-quotation h2 {
+    margin-bottom: 32px;
+  }
+
+  .quotation-name-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .quotation-fields {
+    gap: 20px;
+  }
+
+  .quotation-field input,
+  .quotation-field textarea,
+  .quotation-submit {
+    font-size: 16px;
+  }
+}

@@ -215,15 +215,6 @@
   font-size: 36px;
 }
 
-.dynasty-gallery-heading-icon {
-  display: inline-block;
-  width: 26px;
-  height: 29px;
-  margin-left: 3px;
-  vertical-align: middle;
-  object-fit: contain;
-}
-
 .dynasty-gallery-grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -413,7 +404,7 @@
 .dynasty-footer-about p,
 .dynasty-footer-contact p {
   color: #e5e0d5;
-  font: 400 14px/1.5 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+  font: 400 17px/1.5 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
   overflow-wrap: anywhere;
 }
 
@@ -435,7 +426,7 @@
 
 .dynasty-footer-links a {
   color: #e5e0d5;
-  font: 400 14px/1.5 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+  font: 400 17px/1.5 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
 }
 
 .dynasty-footer-links a:hover,
@@ -480,8 +471,25 @@
 .dynasty-copyright {
   margin: 28px 0 0;
   color: #ddd;
-  font: 400 12px/1.5 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
-  text-align: left;
+  font: 400 17px/1.5 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
+}
+
+#root .dynasty-footer .dynasty-copyright {
+  text-align: center;
+}
+
+.dynasty-copyright a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dynasty-copyright a:hover {
+  color: var(--dynasty-gold);
+}
+
+.dynasty-copyright a:focus-visible {
+  outline: 2px solid var(--dynasty-gold);
+  outline-offset: 3px;
 }
 
 @media (max-width: 760px) {

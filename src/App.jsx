@@ -10,7 +10,6 @@ import useScrollReveal from "./useScrollReveal.js";
 import threeSectionHomepageImage from "./assets/3section-homepage.png";
 import monarchLogo from "./assets/monarchlogo.png";
 import patternImage from "./assets/pattern.png";
-import brandingIcon from "./assets/branding-icon-monarch.svg";
 
 const APP_BASE_PATH = import.meta.env.BASE_URL.replace(/\/$/, "");
 const siteHref = (path = "") => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
@@ -379,20 +378,6 @@ export default function App() {
           text-align: left;
         }
 
-        .monarch-intro-title-line {
-          display: inline-flex;
-          align-items: center;
-          gap: 8px;
-        }
-
-        .monarch-intro-heading-icon {
-          display: block;
-          width: 26px;
-          height: 29px;
-          flex-shrink: 0;
-          object-fit: contain;
-        }
-
         .monarch-intro-content p {
           font-size: 17px;
           font-family: 'Adobe Garamond Pro', 'Adobe Garamond Regular', 'Adobe Garamond', Georgia, serif;
@@ -534,10 +519,6 @@ export default function App() {
             font-size: 42px;
           }
 
-          .monarch-intro-title-line {
-            flex-direction: column;
-            gap: 16px;
-          }
         }
 
         @media (max-width: 480px) {
@@ -684,10 +665,7 @@ export default function App() {
             <h1>
               Where Elegance Meets
               <br />
-              <span className="monarch-intro-title-line">
-                Celebration
-                <img className="monarch-intro-heading-icon" src={brandingIcon} alt="" aria-hidden="true" />
-              </span>
+              Celebration
             </h1>
           </div>
 

@@ -1,5 +1,5 @@
 .patisserie-page {
-  --patisserie-orange: #e65b2d;
+  --patisserie-gold: #c9b276;
   width: 100%;
   overflow: hidden;
   background: #fff;
@@ -38,7 +38,7 @@
 
 .patisserie-content h1 {
   margin: 0 0 35px;
-  color: var(--patisserie-orange);
+  color: var(--patisserie-gold);
   font: 500 46px/1.02 'Wondershine', Georgia, serif;
   text-align: left;
 }
@@ -53,10 +53,14 @@
   margin: 0 0 16px;
 }
 
-.patisserie-content h2 {
+#root .site-main .patisserie-content h2 {
   margin: 10px 0 10px;
   color: #555;
-  font: 600 17px/1.4 'Lora', Georgia, serif;
+  font: 600 17px/1.4 'Wondershine', Georgia, serif;
+}
+
+#root .site-main .patisserie-content h2::after {
+  content: none;
 }
 
 .patisserie-list {

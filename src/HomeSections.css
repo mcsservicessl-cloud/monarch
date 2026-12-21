@@ -123,7 +123,7 @@
   margin: 0 0 13px;
   color: #c9b276;
   font-family: 'Wondershine', serif;
-  font-size: 22px;
+  font-size: 28px;
   font-weight: 400;
   line-height: 1.1;
 }
@@ -193,7 +193,7 @@
   margin: 0 0 7px;
   color: #c9b276;
   font-family: 'Wondershine', serif;
-  font-size: 19px;
+  font-size: 25px;
   font-weight: 400;
   line-height: 1.05;
 }
@@ -345,10 +345,6 @@
   .monarch-highlight-card {
     min-height: 205px;
     padding: 12px 5px;
-  }
-
-  .monarch-highlight-card h3 {
-    font-size: 19px;
   }
 
   .monarch-ballroom-intro h2 {

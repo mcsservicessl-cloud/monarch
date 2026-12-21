@@ -54,14 +54,6 @@
   text-align: left;
 }
 
-.about-heading-icon {
-  display: inline-block;
-  width: 26px;
-  height: 29px;
-  margin-left: 3px;
-  vertical-align: middle;
-}
-
 .about-text p {
   margin: 0 0 14px;
   color: #777;

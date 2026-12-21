@@ -97,12 +97,16 @@
 
 @media (min-width: 1001px) {
   .weddings-venue-row.has-slider {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 51fr) minmax(0, 49fr);
     gap: 3%;
   }
 
   .weddings-venue-row.has-slider.is-reverse {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    grid-template-columns: minmax(0, 49fr) minmax(0, 51fr);
+  }
+
+  .weddings-venue-row.has-slider:not(.is-reverse) .weddings-venue-slider {
+    width: 100%;
   }
 }
 
@@ -121,6 +125,16 @@
   height: clamp(340px, 42vw, 500px);
   overflow: hidden;
   background: #fff;
+}
+
+@media (min-width: 769px) {
+  .weddings-venue-slider {
+    width: 85%;
+  }
+
+  .weddings-venue-row.is-reverse .weddings-venue-slider {
+    margin-left: auto;
+  }
 }
 
 .weddings-venue-slider .weddings-venue-photo {
@@ -158,6 +172,52 @@
 
 .weddings-venue-copy h2 {
   margin-bottom: 16px;
+}
+
+#root .site-main #tuscany-ballroom h2::after {
+  content: none;
+}
+
+.weddings-tuscany-subtitle {
+  display: inline-flex;
+  max-width: 100%;
+  align-items: center;
+  gap: 8px;
+  vertical-align: top;
+}
+
+.weddings-tuscany-subtitle > span {
+  min-width: 0;
+}
+
+.weddings-title-icon {
+  display: block;
+  width: 32px;
+  height: 35px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+@media (min-width: 1101px) {
+  #tuscany-ballroom.has-slider.is-reverse {
+    /* Transfer the space freed by the narrower slider to the content column. */
+    grid-template-columns: minmax(0, calc(14.55% + 459px + var(--page-gutter) * .85)) minmax(0, 1fr);
+  }
+
+  #tuscany-ballroom .weddings-venue-slider {
+    width: 100%;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1100px) {
+  #tuscany-ballroom.has-slider.is-reverse {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  #tuscany-ballroom .weddings-venue-copy {
+    padding: 12px var(--page-gutter);
+  }
 }
 
 .weddings-venue-copy p {
@@ -201,6 +261,20 @@
 .weddings-feature span:last-child {
   color: #9b916f;
   font: 400 11px/1.25 'Wondershine', Georgia, serif;
+}
+
+@media (min-width: 769px) {
+  .weddings-feature strong {
+    max-width: 100%;
+    font-size: 26px;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  .weddings-feature span:last-child {
+    font-size: 17px;
+    line-height: 1.4;
+  }
 }
 
 .weddings-floating-contact {
