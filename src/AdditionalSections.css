@@ -39,26 +39,15 @@
 
 .dynasty-brand {
   display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
+  width: min(100%, 280px);
   margin: 0 0 18px;
-  color: var(--dynasty-orange) !important;
 }
 
-.dynasty-brand-script {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(48px, 6vw, 76px);
-  font-style: italic;
-  font-weight: 600;
-  line-height: .78;
-  letter-spacing: -4px;
-}
-
-.dynasty-brand-sub {
-  margin-top: 9px;
-  color: #d9b49c;
-  font-size: 9px;
-  letter-spacing: 2px;
+.dynasty-brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 .dynasty-dining-copy h2 {
@@ -572,10 +561,6 @@
 @media (max-width: 430px) {
   .dynasty-dining-copy h2 {
     font-size: 28px;
-  }
-
-  .dynasty-brand-script {
-    font-size: 58px;
   }
 
   .dynasty-footer-content {

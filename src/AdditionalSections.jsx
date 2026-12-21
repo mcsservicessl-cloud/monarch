@@ -5,6 +5,7 @@ import dynastyHomeImage1 from "./assets/dynasty-home1.jpg";
 import dynastyHomeImage2 from "./assets/dynasty-home2.jpg";
 import dynastyHomeImage3 from "./assets/dynasty-home3.jpg";
 import dynastyHomeImage4 from "./assets/dynasty-home4.jpg";
+import dynastyLogo from "./assets/dynastylogo.png";
 import cateringHomeImage1 from "./assets/catering-home1.jpg";
 import cateringHomeImage2 from "./assets/catering-home2.jpg";
 import cateringHomeImage3 from "./assets/catering-home3.jpg";
@@ -160,8 +161,7 @@ export default function AdditionalHomeSections() {
         <div className="dynasty-dining-inner">
           <div className="dynasty-dining-copy">
             <a className="dynasty-brand" href="#dining" aria-label="Dynasty Wine and Dine">
-              <span className="dynasty-brand-script">Dynasty</span>
-              <span className="dynasty-brand-sub">WINE &amp; DINE</span>
+              <img className="dynasty-brand-logo" src={dynastyLogo} alt="Dynasty Wine & Dine" />
             </a>
             <h2 id="dining-heading">Savor the legacy of taste</h2>
             <p>

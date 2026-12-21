@@ -221,20 +221,37 @@
 .contact-form-message.is-error { color: #8b3430; border-color: #e4c7c4; background: #fbf1f0; }
 
 .contact-map {
-  width: calc(100% - 16px);
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   height: 450px;
-  margin: 0 8px;
+  margin: 0;
   overflow: hidden;
 }
 
-.contact-map iframe { display: block; width: 100%; height: 100%; border: 0; }
+.contact-map iframe {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  border: 0;
+}
 
 @media (max-width: 768px) {
   .contact-section { width: calc(100% - 48px); padding: 40px 0; }
   .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 25px; }
   .contact-info { padding: 10px 0; }
   .contact-form-wrapper { min-height: auto; padding: 35px 25px; }
-  .contact-map { height: 350px; }
+  .contact-map {
+    width: 100vw;
+    max-width: none;
+    height: clamp(320px, 100vw, 420px);
+    margin-inline: calc(50% - 50vw);
+    padding: 0;
+  }
 }
 
 @media (max-width: 760px) {
@@ -246,7 +263,6 @@
   .contact-section { width: calc(100% - 40px); padding: 35px 0; }
   .contact-form-wrapper { padding: 30px 20px; }
   .contact-form-row { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .contact-map { height: 300px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

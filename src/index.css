@@ -121,3 +121,48 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+@media (max-width: 768px) {
+  #root :is(.site-main, .dynasty-footer) :is(h1, h2, h3, h4, h5, h6, p, li) {
+    text-align: center;
+    margin-inline: auto;
+  }
+
+  #root :is(
+    .monarch-intro-content,
+    .monarch-ballroom-card,
+    .dynasty-dining-copy,
+    .dynasty-catering-copy,
+    .dynasty-restaurant-why-content,
+    .dynasty-restaurant-private-content,
+    .dynasty-restaurant-phone,
+    .dynasty-restaurant-reservation,
+    .patisserie-content,
+    .about-text,
+    .contact-form-heading,
+    .dynasty-footer
+  ) {
+    text-align: center;
+  }
+
+  #root .dynasty-dining-copy {
+    margin-inline: auto;
+  }
+
+  #root .dynasty-brand {
+    align-items: center;
+  }
+
+  #root :is(.patisserie-phone, .dynasty-socials) {
+    justify-content: center;
+  }
+
+  #root .contact-info-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #root .dynasty-footer-logo-image {
+    object-position: center;
+  }
+}

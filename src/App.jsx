@@ -10,6 +10,7 @@ import useScrollReveal from "./useScrollReveal.js";
 import threeSectionHomepageImage from "./assets/3section-homepage.png";
 import monarchLogo from "./assets/monarchlogo.png";
 import patternImage from "./assets/pattern.png";
+import brandingIcon from "./assets/branding-icon-monarch.svg";
 
 const APP_BASE_PATH = import.meta.env.BASE_URL.replace(/\/$/, "");
 const siteHref = (path = "") => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
@@ -378,8 +379,13 @@ export default function App() {
           text-align: left;
         }
 
-        .monarch-intro h1 span {
-          font-size: 25px;
+        .monarch-intro-heading-icon {
+          display: inline-block;
+          width: 26px;
+          height: 29px;
+          margin-left: 3px;
+          vertical-align: middle;
+          object-fit: contain;
         }
 
         .monarch-intro-content p {
@@ -506,7 +512,7 @@ export default function App() {
           }
 
           .monarch-hero {
-            height: clamp(300px, 70vw, 420px);
+            height: clamp(460px, 125vw, 620px);
           }
 
           .monarch-intro {
@@ -522,10 +528,6 @@ export default function App() {
         }
 
         @media (max-width: 480px) {
-          .monarch-hero {
-            height: clamp(240px, 70vw, 300px);
-          }
-
           .monarch-nav a {
             font-size: 14px;
           }
@@ -667,7 +669,7 @@ export default function App() {
         <section className="monarch-intro">
           <div>
             <h1>
-              Where Elegance Meets <span>♔</span>
+              Where Elegance Meets <img className="monarch-intro-heading-icon" src={brandingIcon} alt="" aria-hidden="true" />
               <br />
               Celebration
             </h1>
