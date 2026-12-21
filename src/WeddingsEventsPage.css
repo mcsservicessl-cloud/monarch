@@ -49,7 +49,7 @@
 .weddings-venue-copy h2 {
   margin: 0 0 20px;
   color: var(--weddings-gold);
-  font: 400 clamp(29px, 3.3vw, 39px)/.95 'Cormorant Garamond', Georgia, serif;
+  font: 400 clamp(29px, 3.3vw, 39px)/.95 'Wondershine', Georgia, serif;
   text-align: left;
 }
 
@@ -195,12 +195,12 @@
 
 .weddings-feature strong {
   margin-bottom: 5px;
-  font: 500 17px 'Cormorant Garamond', Georgia, serif;
+  font: 500 17px 'Wondershine', Georgia, serif;
 }
 
 .weddings-feature span:last-child {
   color: #9b916f;
-  font: 400 11px/1.25 'Cormorant Garamond', Georgia, serif;
+  font: 400 11px/1.25 'Wondershine', Georgia, serif;
 }
 
 .weddings-floating-contact {

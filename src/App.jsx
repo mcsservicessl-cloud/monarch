@@ -177,7 +177,7 @@ export default function App() {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&family=Lora:wght@400;500&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:wght@400;500&display=swap');
 
         .monarch-homepage p,
         .dynasty-footer.is-homepage p {
@@ -379,12 +379,17 @@ export default function App() {
           text-align: left;
         }
 
+        .monarch-intro-title-line {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+        }
+
         .monarch-intro-heading-icon {
-          display: inline-block;
+          display: block;
           width: 26px;
           height: 29px;
-          margin-left: 3px;
-          vertical-align: middle;
+          flex-shrink: 0;
           object-fit: contain;
         }
 
@@ -408,7 +413,10 @@ export default function App() {
         }
 
         .monarch-discover-btn {
-          display: inline-block;
+          display: block;
+          width: fit-content;
+          margin-left: 0;
+          margin-right: auto;
           background: #c9b276;
           color: #fff;
           padding: 9px 20px;
@@ -524,6 +532,11 @@ export default function App() {
 
           .monarch-intro h1 {
             font-size: 42px;
+          }
+
+          .monarch-intro-title-line {
+            flex-direction: column;
+            gap: 16px;
           }
         }
 
@@ -669,9 +682,12 @@ export default function App() {
         <section className="monarch-intro">
           <div>
             <h1>
-              Where Elegance Meets <img className="monarch-intro-heading-icon" src={brandingIcon} alt="" aria-hidden="true" />
+              Where Elegance Meets
               <br />
-              Celebration
+              <span className="monarch-intro-title-line">
+                Celebration
+                <img className="monarch-intro-heading-icon" src={brandingIcon} alt="" aria-hidden="true" />
+              </span>
             </h1>
           </div>
 
@@ -697,13 +713,14 @@ export default function App() {
             alt="Grand Monarch ballroom and interior highlights"
           />
         </section>
-        <HomeSections />
-        <AdditionalHomeSections />
+        <HomeSections onNavigate={navigate} />
+        <AdditionalHomeSections onNavigate={navigate} />
           </>
         )}
       </main>
 
       <SiteFooter
+        onNavigate={navigate}
         isWeddingsPage={routeState.page === "weddings"}
         isDynastyPage={routeState.page === "dynasty"}
         isPatisseriePage={routeState.page === "patisserie"}

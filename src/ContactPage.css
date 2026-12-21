@@ -45,7 +45,7 @@
 .contact-heading h1 {
   margin: 0;
   color: var(--contact-gold);
-  font: 400 46px/1.1 'Wondershine', 'Cormorant Garamond', Georgia, serif;
+  font: 400 46px/1.1 'Wondershine', Georgia, serif;
   letter-spacing: normal;
 }
 
@@ -113,7 +113,7 @@
 .contact-form-heading h2 {
   margin: 8px 0 10px;
   color: #29251d;
-  font: 500 34px/1.15 'Cormorant Garamond', Georgia, serif;
+  font: 500 34px/1.15 'Wondershine', Georgia, serif;
   letter-spacing: normal;
 }
 

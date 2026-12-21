@@ -138,8 +138,8 @@ export default function WeddingsEventsPage() {
           Monarch offers the perfect setting to bring your vision to life.
         </p>
         <p>
-          Our versatile ballrooms are thoughtfully designed to adapt to your needs
-          — from intimate gatherings to large-scale galas. With luxurious
+          Our versatile ballrooms are thoughtfully designed to adapt to your needs,
+          from intimate gatherings to large-scale galas. With luxurious
           interiors, customizable décor, and cutting-edge event technology, every
           detail works in harmony to create an atmosphere that is both impressive
           and inviting.
@@ -156,6 +156,7 @@ export default function WeddingsEventsPage() {
       <section className="weddings-venue-list" id="venue-list" aria-label="Our event venues">
         {venues.map((venue, index) => (
           <article
+            id={`${venue.id}-ballroom`}
             className={`weddings-venue-row${index % 2 === 1 ? " is-reverse" : ""}${venue.images ? " has-slider" : ""}`}
             key={venue.id}
           >

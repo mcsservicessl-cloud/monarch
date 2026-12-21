@@ -30,18 +30,21 @@ const highlights = [
 
 const ballrooms = [
   {
+    id: "tuscany",
     name: "Tuscany Ballroom",
     image: tuscanyHomeImage,
     heading: "Where Elegance Meets Professional Sophistication",
     description: "Ideal for weddings, conferences, and formal gatherings",
   },
   {
+    id: "grand",
     name: "Grand Ballroom",
     image: grandBallroomHomeImage,
     heading: "The Ultimate Stage for Grand Celebrations",
     description: "Perfect for weddings, dinner dances, and glamorous events",
   },
   {
+    id: "royal",
     name: "Royal Ballroom",
     image: royalBallroomHomeImage,
     heading: "Intimate Charm for Life’s Special Moments",
@@ -84,7 +87,7 @@ export function SectionImage({ src, alt, className, onLoad, onError, ...attribut
   );
 }
 
-export default function HomeSections() {
+export default function HomeSections({ onNavigate }) {
   return (
     <div className="monarch-sections">
       <section className="monarch-highlights" aria-labelledby="highlights-heading">
@@ -116,9 +119,9 @@ export default function HomeSections() {
             <p>
               Grand Monarch Ballrooms offer a perfect blend of sophistication and
               versatility, designed to host everything from grand weddings and
-              corporate galas to intimate celebrations. With three beautifully
-              appointed venues—the Grand Ballroom, Tuscany Ballroom, and Royal
-              Ballroom—each space features exquisite décor, customizable lighting,
+              corporate galas to intimate celebrations. Our three beautifully
+              appointed venues, the Grand Ballroom, Tuscany Ballroom, and Royal
+              Ballroom, feature exquisite décor, customizable lighting,
               and modern amenities to suit your event’s unique style. Whether you’re
               planning a lavish reception or a private gathering, our ballrooms
               provide the ideal backdrop for unforgettable moments.
@@ -136,7 +139,12 @@ export default function HomeSections() {
                 <div className="category">{ballroom.name}</div>
                 <h3>{ballroom.heading}</h3>
                 <p>{ballroom.description}</p>
-                <a className="monarch-ballroom-btn" href="#ballrooms-heading">
+                <a
+                  className="monarch-ballroom-btn"
+                  href={`${import.meta.env.BASE_URL}weddings-events#${ballroom.id}-ballroom`}
+                  onClick={(event) => onNavigate?.(event, `${import.meta.env.BASE_URL}weddings-events#${ballroom.id}-ballroom`)}
+                  aria-label={`View details for ${ballroom.name}`}
+                >
                   View Details
                 </a>
               </article>

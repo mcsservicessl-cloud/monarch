@@ -49,7 +49,7 @@
 .about-text h2 {
   margin: 0 0 20px;
   color: var(--about-gold);
-  font: 400 46px/1.1 'Wondershine', 'Cormorant Garamond', Georgia, serif;
+  font: 400 46px/1.1 'Wondershine', Georgia, serif;
   letter-spacing: normal;
   text-align: left;
 }

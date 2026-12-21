@@ -13,6 +13,7 @@ import cateringHomeImage4 from "./assets/catering-home4.jpg";
 import monarchLogo from "./assets/monarchlogo.png";
 import patternImage from "./assets/pattern.png";
 import dynastyPatternImage from "./assets/dynasty-pattern.png";
+import brandingIcon from "./assets/branding-icon-monarch.svg";
 
 const siteHref = (path = "") => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
 
@@ -89,7 +90,7 @@ function GalleryTile({ image, index, isLoaded, onLoad, onError, onOpen }) {
   );
 }
 
-export default function AdditionalHomeSections() {
+export default function AdditionalHomeSections({ onNavigate }) {
   const [activeDiningSlide, setActiveDiningSlide] = useState(0);
   const [activeCateringSlide, setActiveCateringSlide] = useState(0);
   const [loadedGalleryIndices, setLoadedGalleryIndices] = useState([]);
@@ -171,7 +172,11 @@ export default function AdditionalHomeSections() {
               prepared by experienced chefs who promise a truly memorable dining
               experience.
             </p>
-            <a className="dynasty-button dynasty-button-orange" href="#contact">
+            <a
+              className="dynasty-button dynasty-button-orange"
+              href={siteHref("dynasty")}
+              onClick={(event) => onNavigate?.(event, siteHref("dynasty"))}
+            >
               Dine with us
             </a>
           </div>
@@ -220,7 +225,6 @@ export default function AdditionalHomeSections() {
             </div>
           </div>
           <div className="dynasty-catering-copy">
-            <p className="dynasty-eyebrow">GRAND MONARCH OUTDOOR CATERING</p>
             <h2 id="catering-heading">Exceptional Outdoor Catering for Every Celebration</h2>
             <p>
               From intimate home functions to grand celebrations, Grand Monarch
@@ -241,7 +245,7 @@ export default function AdditionalHomeSections() {
 
       <section className="dynasty-gallery-section" id="gallery" aria-labelledby="gallery-heading">
         <div className="dynasty-gallery-heading">
-          <h2 id="gallery-heading">Image Gallery <span aria-hidden="true">♧</span></h2>
+          <h2 id="gallery-heading">Image Gallery <img className="dynasty-gallery-heading-icon" src={brandingIcon} alt="" aria-hidden="true" /></h2>
         </div>
         <div className="dynasty-gallery-grid">
           {galleryImages.map((image, index) => (
@@ -317,8 +321,16 @@ export default function AdditionalHomeSections() {
   );
 }
 
-export function SiteFooter({ isWeddingsPage = false, isDynastyPage = false, isPatisseriePage = false, isContactPage = false, isAboutPage = false }) {
+export function SiteFooter({ isWeddingsPage = false, isDynastyPage = false, isPatisseriePage = false, isContactPage = false, isAboutPage = false, onNavigate }) {
   const isHomePage = !isWeddingsPage && !isDynastyPage && !isPatisseriePage && !isContactPage && !isAboutPage;
+  const quickLinks = [
+    { label: "Home", href: siteHref("#home") },
+    { label: "The Venue", href: siteHref("weddings-events#venue-list") },
+    { label: "Weddings and Events", href: siteHref("weddings-events") },
+    { label: "Fine Dining and Patisserie", href: siteHref("patisserie") },
+    { label: "Contact Us", href: siteHref("contact-us") },
+    { label: "About Us", href: siteHref("about-us") },
+  ];
 
   return (
     <footer className={`dynasty-footer${isHomePage ? " is-homepage" : ""}`} id="contact">
@@ -328,7 +340,7 @@ export function SiteFooter({ isWeddingsPage = false, isDynastyPage = false, isPa
 
       <div className="dynasty-footer-content">
         <div className="dynasty-footer-about">
-          <a className="dynasty-footer-logo" href={isHomePage ? "#home" : siteHref("#home")} aria-label="Grand Monarch home">
+          <a className="dynasty-footer-logo" href={siteHref("#home")} onClick={(event) => onNavigate?.(event, siteHref("#home"))} aria-label="Grand Monarch home">
             <img className="dynasty-footer-logo-image" src={monarchLogo} alt="Grand Monarch" />
           </a>
           <p>
@@ -342,12 +354,11 @@ export function SiteFooter({ isWeddingsPage = false, isDynastyPage = false, isPa
 
         <div className="dynasty-footer-links">
           <h3>Quick Links</h3>
-          <a href={isHomePage ? "#home" : siteHref("#home")}>Home</a>
-          <a href={isWeddingsPage ? "#venue-list" : isHomePage ? "#ballrooms-heading" : siteHref("#ballrooms-heading")}>The Venue</a>
-          <a href={isWeddingsPage ? "#venue-list" : siteHref("weddings-events")}>Weddings and Events</a>
-          <a href={isPatisseriePage ? "#patisserie-intro" : siteHref("patisserie")}>Fine Dining and Patisserie</a>
-          <a href={siteHref("contact-us")}>Contact Us</a>
-          <a href={siteHref("about-us")}>About Us</a>
+          {quickLinks.map((link) => (
+            <a href={link.href} onClick={(event) => onNavigate?.(event, link.href)} key={link.label}>
+              {link.label}
+            </a>
+          ))}
         </div>
 
         <div className="dynasty-footer-contact">

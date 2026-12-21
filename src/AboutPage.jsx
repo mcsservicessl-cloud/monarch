@@ -35,7 +35,7 @@ export default function AboutPage() {
               dining, we believe every experience deserves to feel grand.
             </p>
             <p>
-              At Grand Monarch, it&apos;s not just about the venue — it&apos;s
+              At Grand Monarch, it&apos;s not just about the venue. It&apos;s
               about the feeling. The quiet confidence of seamless service, the
               comfort of thoughtful design, and the joy of unforgettable
               memories. This is more than a destination. This is your stage,

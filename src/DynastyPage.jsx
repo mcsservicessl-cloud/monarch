@@ -15,8 +15,8 @@ const privateDiningImages = [privateDiningImage1, privateDiningImage2, privateDi
 
 const reasons = [
   "From spicy to subtle, our menu has something for every taste bud",
-  "Whether it’s a cozy dinner for two, a family feast, or a business bite—we’ve got you covered",
-  "Great flavors, warm service, and real value—every visit is worth it",
+  "Whether it’s a cozy dinner for two, a family feast, or a business bite, we’ve got you covered",
+  "Great flavors, warm service, and real value. Every visit is worth it",
 ];
 
 export default function DynastyPage() {
@@ -61,7 +61,7 @@ export default function DynastyPage() {
         <div className="dynasty-restaurant-intro-content">
           <h1>Dynasty Fusion<br />Restaurant</h1>
           <p>
-            At Grand Monarch, it’s not just about the venue—it’s about the
+            At Grand Monarch, it’s not just about the venue. It’s about the
             feeling. The quiet confidence of seamless service, the comfort of
             thoughtful design, and the joy of unforgettable memories. This is
             more than a destination. This is your stage, your celebration, your
@@ -69,7 +69,7 @@ export default function DynastyPage() {
           </p>
           <p>
             At Dynasty, flavor knows no borders. Indulge in an exquisite
-            selection of Chinese, Indian, and Continental cuisine—each dish
+            selection of Chinese, Indian, and Continental cuisine, each dish
             masterfully crafted by our talented expatriate chefs who bring the
             authentic essence of their homelands to your table.
           </p>
