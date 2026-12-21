@@ -5,5 +5,5 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   // The cPanel site is published in the /mon/ subdirectory.
-  base: '/mon/',
+  base: process.env.VITE_BASE_PATH || "/monarch"
 })
