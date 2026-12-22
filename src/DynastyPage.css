@@ -200,6 +200,14 @@
 }
 
 @media (max-width: 768px) {
+  .dynasty-restaurant-why-content li::before {
+    content: none;
+  }
+
+  .dynasty-restaurant-why-content li + li {
+    margin-top: 14px;
+  }
+
   .dynasty-restaurant-intro {
     grid-template-columns: 1fr;
     gap: 30px;

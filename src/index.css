@@ -149,7 +149,8 @@ code {
 
 @media (max-width: 768px) {
   #root .site-main :is(h1, h2) {
-    font-size: 25px;
+    font-size: 29px;
+    letter-spacing: 0.02em;
   }
 
   #root .site-main :is(.monarch-discover-btn, .monarch-ballroom-btn, .dynasty-button) {
